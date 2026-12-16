@@ -1,43 +1,51 @@
-## Ben Dowen, The Full Snack Tester
+<img src="images/banner.svg" width="100%" alt="Ben Dowen, The Full Snack Tester. Quality Engineering at the pace of AI.">
 
-I am currently a Lead Quality Engineer at [Mimica Automation](https://www.mimica.ai).
+## AI sped up software delivery. I help teams keep the quality.
 
-I started my adventure into software testing and exploring quality in 2012. Since then I have developed a keen sense of [what quality means to me](https://www.dowen.me.uk/what-does-quality-mean-to-me/ "What quality means to me"), and [reflected on my various roles](https://www.dowen.me.uk/when-is-a-tester-not-a-tester/ "When is a software tester not a software tester").
+I'm a **Lead Quality Engineer at [Mimica Automation](https://www.mimica.ai)**. I support teams to maintain quality at the overwhelming pace of AI-driven delivery, applying Quality Engineering principles and agentic tooling to embrace an **AI SDLC**.
 
-I have worked in a range of domains, across Enterprise Virtualisation, Consultancy, Racing and Betting, Health Technology, and now Automation, demonstrating skills in various technologies hosted on platforms including bare metal and virtualization up to enterprise solutions to modern cloud infrastructure.
+<p>
+<a href="https://www.fullsnacktester.com"><img src="images/button-website.svg" height="36" alt="Portfolio"></a>
+<a href="https://www.dowen.me.uk"><img src="images/button-blog.svg" height="36" alt="Blog"></a>
+<a href="https://www.linkedin.com/in/dowenb/"><img src="images/button-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="https://www.ministryoftesting.com/p/fullsnacktester"><img src="images/button-mot.svg" height="36" alt="Ministry of Testing"></a>
+</p>
 
-I've worked on modern NodeJS micro-services running high-performance event-driven architectures, mobile and web apps, backend APIs, and AI-powered libraries.
+## Fresh from the snack cupboard
 
-I use a combination of test analysis, automation, tool building, and collaborative exploratory testing to support teams to build better software.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.ministryoftesting.com/testbash-sessions/navigating-a-career-in-quality-engineering"><img src="images/card-speaking.svg" width="100%" alt="Watch my TestBash talk"></a>
+<h3>On stage</h3>
+<p><a href="https://www.ministryoftesting.com/testbash-sessions/navigating-a-career-in-quality-engineering"><b>Navigating a career in Quality Engineering</b></a></p>
+<p>TestBash Brighton 2025. Show your impact, build feedback loops and own your career.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.ministryoftesting.com/chapters/software-testing-live"><img src="images/card-live.svg" width="100%" alt="Software Testing Live"></a>
+<h3>Hosting</h3>
+<p><a href="https://www.ministryoftesting.com/chapters/software-testing-live"><b>Software Testing Live</b></a></p>
+<p>Guests and I test something live online, as a Ministry of Testing Chapter.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://podcasters.spotify.com/pod/show/qualitytalkspodcast/episodes/Picking-Your-Battles-with-Ben-Dowen-e3lfv07"><img src="images/card-podcast.svg" width="100%" alt="Listen to Picking Your Battles"></a>
+<h3>On the mic</h3>
+<p><a href="https://podcasters.spotify.com/pod/show/qualitytalkspodcast/episodes/Picking-Your-Battles-with-Ben-Dowen-e3lfv07"><b>Picking Your Battles</b></a></p>
+<p>Quality Talks, 2026. The impact of AI and scaling quality in fast-moving teams.</p>
+</td>
+</tr>
+</table>
 
-I support the testing community, [advocating for software testing](https://youtu.be/lZgtN0d9i4w "Ben talking with Karen Tests Stuff on YouTube"), hosting live events, and speaking at conferences. I was also a Ministry of Testing Ambassador in 2025 and 2026.
+**Software Testing Live episodes include:**
 
-## Portfolio
+- 🏦 [Breaking the bank](https://www.ministryoftesting.com/media-sessions/software-testing-live-episode-01-breaking-the-bank) with Rahul Parwal
+- 🔓 [Access all areas](https://www.ministryoftesting.com/talks/software-testing-live-episode-02-access-all-areas) with Jane D'Cruze
+- 🎄 [Christmas Special](https://www.ministryoftesting.com/media-sessions/software-testing-live-episode-09-christmas-special) with Gary Hawkes and Ujjwal Kumar Singh
 
-My portfolio is a work in progress, at this time it is a good landing page for my various projects and social media presence. Over time I will develop it further.
+**You may also know me from:**
 
-[https://www.fullsnacktester.com](https://www.fullsnacktester.com "https://www.fullsnacktester.com")
+- 🎙️ This Week in Quality, hosting and guesting since 2023
+- 🏅 Being a Ministry of Testing Ambassador in 2025 and 2026
+- 🛒 [Snack Shop](https://github.com/make-believe-labs/snack-shop), my practice app, used in a workshop I helped teach at TestBash 2024
 
-## Software Testing Live
-
-I host [Software Testing Live](https://www.ministryoftesting.com/chapters/software-testing-live), a Ministry of Testing Chapter where guests and I test something live online. Episodes include:
-
-- [Episode 01: Breaking the bank](https://www.ministryoftesting.com/media-sessions/software-testing-live-episode-01-breaking-the-bank) with Rahul Parwal
-- [Episode 02: Access all areas](https://www.ministryoftesting.com/talks/software-testing-live-episode-02-access-all-areas) with Jane D'Cruze
-- [Episode 09: Christmas Special](https://www.ministryoftesting.com/media-sessions/software-testing-live-episode-09-christmas-special) with Gary Hawkes and Ujjwal Kumar Singh
-
-## Speaking and appearances
-
-- **[TestBash Brighton 2025](https://www.ministryoftesting.com/events/testbash-brighton-2025):** presented "Navigating a career in Quality Engineering" on stage, sharing practical techniques to show your impact at different levels, build feedback loops that support your growth, and own your career
-- **TestBash 2024:** helped teach a workshop, using my practice app [Snack Shop](https://github.com/make-believe-labs/snack-shop)
-- **This Week in Quality (formerly [This Week in Testing](https://www.dowen.me.uk/posts/this-week-in-testing/)):** hosted and guested on the Ministry of Testing show multiple times since 2023
-
-I have also [appeared as a guest on several podcasts, panel discussions, and YouTube](https://www.dowen.me.uk/appearances/). You can find more on my [Ministry of Testing profile](https://www.ministryoftesting.com/p/fullsnacktester).
-
-## Contact me
-
-Find me on LinkedIn:
-
-[https://www.linkedin.com/in/dowenb/](https://www.linkedin.com/in/dowenb/ "https://www.linkedin.com/in/dowenb/")
-
-Also posted on: https://www.dowen.me.uk/about/
+I've been testing software since 2012, from enterprise virtualisation and betting to health tech and automation. [More about me](https://www.dowen.me.uk/about/) · [All my appearances](https://www.dowen.me.uk/appearances/)
