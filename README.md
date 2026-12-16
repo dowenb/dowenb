@@ -16,7 +16,7 @@ I'm a **Lead Quality Engineer at [Mimica Automation](https://www.mimica.ai)**. I
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://www.ministryoftesting.com/testbash-sessions/navigating-a-career-in-quality-engineering"><img src="images/card-speaking.svg" width="100%" alt="Watch my TestBash talk"></a>
+<a href="https://www.ministryoftesting.com/testbash-sessions/navigating-a-career-in-quality-engineering"><img src="images/card-speaking.svg" width="100%" alt="Ben on stage at TestBash Brighton 2025, pointing towards the slides"></a>
 <h3>On stage</h3>
 <p><a href="https://www.ministryoftesting.com/testbash-sessions/navigating-a-career-in-quality-engineering"><b>Navigating a career in Quality Engineering</b></a></p>
 <p>TestBash Brighton 2025. Show your impact, build feedback loops and own your career.</p>
