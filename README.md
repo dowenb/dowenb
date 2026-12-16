@@ -10,7 +10,7 @@ I've worked on modern NodeJS micro-services running high-performance event-drive
 
 I use a combination of test analysis, automation, tool building, and collaborative exploratory testing to support teams to build better software.
 
-I support the testing community, [advocating for software testing](https://youtu.be/lZgtN0d9i4w "Ben talking with Karen Tests Stuff on YouTube"), hosting live events, and speaking at conferences. I was also a TestBash Brighton 2025 Ambassador.
+I support the testing community, [advocating for software testing](https://youtu.be/lZgtN0d9i4w "Ben talking with Karen Tests Stuff on YouTube"), hosting live events, and speaking at conferences. I was also a Ministry of Testing Ambassador in 2025 and 2026.
 
 ## Portfolio
 
@@ -30,7 +30,7 @@ I host [Software Testing Live](https://www.ministryoftesting.com/chapters/softwa
 
 - **[TestBash Brighton 2025](https://www.ministryoftesting.com/events/testbash-brighton-2025):** presented "Navigating a career in Quality Engineering" on stage, sharing practical techniques to show your impact at different levels, build feedback loops that support your growth, and own your career
 - **TestBash 2024:** helped teach a workshop, using my practice app [Snack Shop](https://github.com/make-believe-labs/snack-shop)
-- **[This Week in Testing](https://www.dowen.me.uk/posts/this-week-in-testing/):** co-hosted the Ministry of Testing community event with Simon Tomes in 2023
+- **This Week in Quality (formerly [This Week in Testing](https://www.dowen.me.uk/posts/this-week-in-testing/)):** hosted and guested on the Ministry of Testing show multiple times since 2023
 
 I have also [appeared as a guest on several podcasts, panel discussions, and YouTube](https://www.dowen.me.uk/appearances/). You can find more on my [Ministry of Testing profile](https://www.ministryoftesting.com/p/fullsnacktester).
 
